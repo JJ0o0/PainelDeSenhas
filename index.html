@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Atendimento Jotastático</title>
+    <link rel="stylesheet" href="css/style.css" />
+    <script src="js/script.js" defer></script>
+  </head>
+  <body>
+    <header>
+      <img src="images/logo.png" alt="" />
+      <div id="clock">00:00:00</div>
+    </header>
+
+    <main>
+      <section id="solicitar-senha">
+        <h2>Solicitar Senha</h2>
+        <form id="form-senha">
+          <label for="tipo">Tipo de Atendimento:</label>
+          <select id="tipo">
+            <option value="normal">Normal</option>
+            <option value="preferencial">Preferencial</option>
+            <option value="emergencia">Emergência</option>
+          </select>
+          <button type="submit">Solicitar Senha</button>
+        </form>
+      </section>
+
+      <section id="fila-atual">
+        <h2>Fila de Atendimentos</h2>
+        <div>
+          <h3>Preferenciais</h3>
+          <ul id="fila-preferencial"></ul>
+        </div>
+        <div>
+          <h3>Normais</h3>
+          <ul id="fila-normal"></ul>
+        </div>
+        <button id="chamar-proximo">Chamar Próximo Atendimento</button>
+      </section>
+
+      <section id="ultimas-senhas">
+        <h2>Últimas Senhas Atendidas</h2>
+        <ul id="lista-ultimas"></ul>
+      </section>
+
+      <section id="tma">
+        <h2>Relatório de TMA (Tempo Médio de Atendimento)</h2>
+        <p id="tma-valor">TMA: 0 segundos</p>
+      </section>
+    </main>
+  </body>
+</html>
